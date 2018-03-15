@@ -2,13 +2,13 @@
 
 ## Content
 ### Algorithms
-* AVGContrast
-* AVGContrastCascade
-* GlassBlend
-* MostBright
-* MostBrightWithTreshold
-* MostColorful
-* MostContrastBW
+* [AVGContrast](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/AVGContrast)
+* [AVGContrastCascade](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/AVGContrastCascade)
+* [GlassBlend](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/GlassBlend)
+* [MostBright](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostBright)
+* [MostBrightWithTreshold](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostBrightWithTreshold)
+* [MostColorful](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostColorful)
+* [MostContrastBW](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostContrastBW)
 * MostDark
 * MostDarkWithTreshold
 ### Processing
