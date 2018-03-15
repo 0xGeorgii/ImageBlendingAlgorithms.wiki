@@ -1,5 +1,7 @@
 # AVGContrastCascade
 
+Generates image consequently reduce the next's intensive in a chunk
+
 ## Path
 
 [ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/AVGContrastCascade.cs](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/blob/master/ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/AVGContrastCascade.cs)
