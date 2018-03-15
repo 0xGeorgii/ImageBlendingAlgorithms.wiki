@@ -1,5 +1,7 @@
 # AVGContrast
 
+Generates image with calculating average contrast pixels with normalization.
+
 ## Path
 
 [ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/AVGContrast.cs](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/blob/master/ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/AVGContrast.cs)
