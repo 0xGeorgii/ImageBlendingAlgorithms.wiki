@@ -2,11 +2,11 @@
 
 Generates image with the selecting the most bright pixels
 
-### Path
+## Path
 
 [ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/MostBright.cs](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/blob/master/ImageBlendingAlgorithms/IBALib/BlendingAlgorithms/MostBright.cs)
 
-### Essential code
+## Essential code
 
 ```
 public override Color Calculate(IEnumerable<Color> colors )
@@ -17,7 +17,7 @@ public override Color Calculate(IEnumerable<Color> colors )
 }
 ```
 
-### Examples
+## Examples
 
 the results of handling 3 source images
 
