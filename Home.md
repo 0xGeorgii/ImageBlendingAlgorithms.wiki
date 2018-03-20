@@ -15,4 +15,4 @@
 * [Workflow](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/Workflow)
 ### HowTo
 * [Create the new algorithm](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/How-to-create-the-new-algorithm)
-* Create the new processing command
+* [Create the new processing command](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/How-to-create-the-new-processing-command)
