@@ -12,7 +12,7 @@
 * [MostDark](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostDark)
 * [MostDarkWithTreshold](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostDarkWithTreshold)
 ### Processing
-* Workflow
+* [Workflow](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/Workflow)
 ### HowTo
 * Create the new algorithm
 * Create the new processing command
