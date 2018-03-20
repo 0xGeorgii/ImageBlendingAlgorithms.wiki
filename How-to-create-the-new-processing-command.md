@@ -9,6 +9,7 @@ public interface IImageProcessorCommand
 ```
 
 `T` - is a type - representation of colour (RBG)
+
 `images` - images you pass inside, all of them should be returned respectfully to the command
 
 Examples: `ApplyAlgorithmCommand` and `ScaleImageCommand`
