@@ -9,7 +9,7 @@
 * [MostBrightWithTreshold](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostBrightWithTreshold)
 * [MostColorful](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostColorful)
 * [MostContrastBW](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostContrastBW)
-* MostDark
+* [MostDark](https://github.com/GeorgePlotnikov/ImageBlendingAlgorithms/wiki/MostDark)
 * MostDarkWithTreshold
 ### Processing
 * Workflow
