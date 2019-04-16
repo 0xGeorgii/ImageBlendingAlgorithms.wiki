@@ -38,7 +38,7 @@ private static double GetV(Color c)
 
 the results of handling 3 source images
 
-<img src="https://scontent-arn2-1.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/15538842_351862161857521_8225205380813160448_n.jpg" />
+<img src="https://scontent-arn2-1.cdninstagram.com/vp/3daa6a79a9539f5f4564248c1090932e/5D519E17/t51.2885-15/sh0.08/e35/s640x640/15538842_351862161857521_8225205380813160448_n.jpg?_nc_ht=scontent-arn2-1.cdninstagram.com"  width="700" />
 
 ***
 
